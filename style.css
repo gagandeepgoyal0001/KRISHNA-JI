@@ -1,0 +1,638 @@
+/* 🕉️ Janmashtami Sacred Styles 🕉️ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --divine-blue: #1a237e;
+    --krishna-blue: #283593;
+    --royal-purple: #4527a0;
+    --golden: #ffd700;
+    --divine-gold: #ffb300;
+    --peacock-blue: #006064;
+    --sacred-orange: #ff6f00;
+    --lotus-pink: #e91e63;
+    --pure-white: #ffffff;
+    --soft-cream: #fef7e6;
+}
+
+body {
+    font-family: 'Noto Sans Devanagari', 'Cinzel', serif;
+    background: linear-gradient(135deg, 
+        var(--divine-blue) 0%, 
+        var(--krishna-blue) 25%, 
+        var(--royal-purple) 50%, 
+        var(--peacock-blue) 75%, 
+        var(--divine-blue) 100%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+    color: var(--pure-white);
+    line-height: 1.6;
+}
+
+/* Particle Animation Background */
+.particles-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--golden);
+    border-radius: 50%;
+    box-shadow: 0 0 10px var(--golden);
+    animation: sparkle 3s ease-in-out infinite;
+}
+
+.particle:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+.particle:nth-child(2) { top: 40%; left: 80%; animation-delay: 0.5s; }
+.particle:nth-child(3) { top: 60%; left: 30%; animation-delay: 1s; }
+.particle:nth-child(4) { top: 80%; left: 70%; animation-delay: 1.5s; }
+.particle:nth-child(5) { top: 30%; left: 50%; animation-delay: 2s; }
+.particle:nth-child(6) { top: 70%; left: 15%; animation-delay: 2.5s; }
+.particle:nth-child(7) { top: 50%; left: 85%; animation-delay: 0.8s; }
+.particle:nth-child(8) { top: 90%; left: 40%; animation-delay: 1.2s; }
+.particle:nth-child(9) { top: 15%; left: 60%; animation-delay: 1.8s; }
+.particle:nth-child(10) { top: 35%; left: 90%; animation-delay: 2.2s; }
+
+@keyframes sparkle {
+    0%, 100% { 
+        opacity: 0; 
+        transform: scale(0.5) rotate(0deg); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: scale(1.2) rotate(180deg); 
+    }
+}
+
+/* Floating Petals */
+.petals-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.petal {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: var(--lotus-pink);
+    border-radius: 50% 0 50% 0;
+    transform: rotate(45deg);
+    animation: float 8s ease-in-out infinite;
+    opacity: 0.7;
+}
+
+.petal:nth-child(1) { left: 10%; animation-delay: 0s; }
+.petal:nth-child(2) { left: 30%; animation-delay: 2s; }
+.petal:nth-child(3) { left: 50%; animation-delay: 4s; }
+.petal:nth-child(4) { left: 70%; animation-delay: 6s; }
+.petal:nth-child(5) { left: 90%; animation-delay: 1s; }
+
+@keyframes float {
+    0% {
+        transform: translateY(-100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.7;
+    }
+    90% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Music Control */
+.music-control {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+#musicToggle {
+    background: linear-gradient(45deg, var(--divine-gold), var(--golden));
+    border: none;
+    border-radius: 50px;
+    padding: 12px 20px;
+    color: var(--divine-blue);
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+    transition: all 0.3s ease;
+    font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+#musicToggle:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+}
+
+.music-icon {
+    font-size: 1.2em;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* Main Container */
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+.header {
+    text-align: center;
+    padding: 60px 0;
+    animation: fadeInDown 1.5s ease-out;
+}
+
+.om-symbol {
+    font-size: 4rem;
+    color: var(--golden);
+    margin-bottom: 20px;
+    animation: rotate 10s linear infinite;
+    text-shadow: 0 0 20px var(--golden);
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.main-title {
+    margin-bottom: 30px;
+}
+
+.sanskrit {
+    display: block;
+    font-size: 3.5rem;
+    font-weight: 700;
+    background: linear-gradient(45deg, var(--golden), var(--divine-gold), var(--sacred-orange));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 10px rgba(255, 215, 0, 0.3);
+}
+
+.subtitle {
+    display: block;
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--soft-cream);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.divine-line {
+    width: 200px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--golden), transparent);
+    margin: 0 auto;
+    border-radius: 2px;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 5px var(--golden); }
+    to { box-shadow: 0 0 20px var(--golden), 0 0 30px var(--golden); }
+}
+
+/* Krishna Image Section */
+.krishna-section {
+    text-align: center;
+    padding: 60px 0;
+    animation: fadeInUp 1.5s ease-out 0.5s both;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.divine-glow {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+    background: radial-gradient(circle, 
+        rgba(255, 215, 0, 0.3) 0%, 
+        rgba(255, 215, 0, 0.1) 50%, 
+        transparent 70%);
+    border-radius: 50%;
+    animation: divineGlow 3s ease-in-out infinite;
+    z-index: -1;
+}
+
+@keyframes divineGlow {
+    0%, 100% { transform: scale(1); opacity: 0.3; }
+    50% { transform: scale(1.1); opacity: 0.6; }
+}
+
+.krishna-image {
+    width: 350px;
+    height: 350px;
+    object-fit: contain;
+    background: radial-gradient(circle, 
+        rgba(255, 255, 255, 0.1) 0%, 
+        rgba(255, 215, 0, 0.05) 50%, 
+        rgba(26, 35, 126, 0.2) 100%);
+    border-radius: 50%;
+    border: 5px solid var(--golden);
+    box-shadow: 
+        0 0 30px rgba(255, 215, 0, 0.5),
+        0 0 60px rgba(255, 215, 0, 0.3),
+        inset 0 0 30px rgba(255, 215, 0, 0.1);
+    transition: all 0.3s ease;
+    padding: 10px;
+}
+
+.krishna-image:hover {
+    transform: scale(1.05);
+    box-shadow: 
+        0 0 40px rgba(255, 215, 0, 0.7),
+        0 0 80px rgba(255, 215, 0, 0.5);
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 40px;
+    background: linear-gradient(45deg, var(--golden), var(--divine-gold));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+}
+
+/* Mantra Section */
+.mantra-section {
+    padding: 80px 0;
+    text-align: center;
+    animation: fadeInLeft 1.5s ease-out 1s both;
+}
+
+.mantra-container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 50px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.sanskrit-verse {
+    font-size: 1.8rem;
+    color: var(--soft-cream);
+    margin: 20px 0;
+    font-weight: 500;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    animation: mantraGlow 4s ease-in-out infinite;
+}
+
+@keyframes mantraGlow {
+    0%, 100% { text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); }
+    50% { text-shadow: 0 0 20px var(--golden), 0 2px 10px rgba(0, 0, 0, 0.5); }
+}
+
+/* Wishes Section */
+.wishes-section {
+    padding: 80px 0;
+    animation: fadeInRight 1.5s ease-out 1.5s both;
+}
+
+.wishes-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.wish-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.wish-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(255, 215, 0, 0.3);
+    border-color: rgba(255, 215, 0, 0.4);
+}
+
+.wish-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+.wish-card:nth-child(2) .wish-icon { animation-delay: 0.5s; }
+.wish-card:nth-child(3) .wish-icon { animation-delay: 1s; }
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.wish-card p {
+    font-size: 1.1rem;
+    color: var(--soft-cream);
+    line-height: 1.6;
+}
+
+/* Significance Section */
+.significance-section {
+    padding: 80px 0;
+    animation: fadeInUp 1.5s ease-out 2s both;
+}
+
+.significance-container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 50px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.significance-content p {
+    font-size: 1.3rem;
+    color: var(--soft-cream);
+    text-align: center;
+    margin-bottom: 40px;
+    line-height: 1.8;
+}
+
+.divine-qualities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.quality {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    background: rgba(255, 215, 0, 0.1);
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.quality:hover {
+    background: rgba(255, 215, 0, 0.2);
+    transform: scale(1.05);
+}
+
+.quality-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.quality span:last-child {
+    font-size: 1.1rem;
+    color: var(--soft-cream);
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    padding: 60px 0 40px;
+    text-align: center;
+    animation: fadeIn 1.5s ease-out 2.5s both;
+}
+
+.footer-content {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 40px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.peacock-feather {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    animation: sway 3s ease-in-out infinite;
+}
+
+@keyframes sway {
+    0%, 100% { transform: rotate(-5deg); }
+    50% { transform: rotate(5deg); }
+}
+
+.footer-mantra {
+    font-size: 1.4rem;
+    color: var(--golden);
+    margin: 15px 0;
+    font-weight: 500;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.lotus-symbol {
+    font-size: 2.5rem;
+    margin-top: 20px;
+    animation: bloom 4s ease-in-out infinite;
+}
+
+@keyframes bloom {
+    0%, 100% { transform: scale(1) rotate(0deg); }
+    50% { transform: scale(1.1) rotate(180deg); }
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .sanskrit {
+        font-size: 2.5rem;
+    }
+    
+    .subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .krishna-image {
+        width: 280px;
+        height: 280px;
+        padding: 8px;
+    }
+    
+    .mantra-container,
+    .significance-container {
+        padding: 30px 20px;
+    }
+    
+    .sanskrit-verse {
+        font-size: 1.4rem;
+    }
+    
+    .wishes-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .divine-qualities {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .om-symbol {
+        font-size: 3rem;
+    }
+    
+    .sanskrit {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .krishna-image {
+        width: 220px;
+        height: 220px;
+        padding: 6px;
+    }
+    
+    .sanskrit-verse {
+        font-size: 1.2rem;
+    }
+    
+    .music-control {
+        top: 10px;
+        right: 10px;
+    }
+    
+    #musicToggle {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--divine-blue);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(var(--golden), var(--divine-gold));
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(var(--divine-gold), var(--sacred-orange));
+}
+
+/* Selection Color */
+::selection {
+    background: rgba(255, 215, 0, 0.3);
+    color: var(--pure-white);
+}
+
+::-moz-selection {
+    background: rgba(255, 215, 0, 0.3);
+    color: var(--pure-white);
+}
